@@ -90,6 +90,8 @@ And from here on out, you can use the new_feature environment on your hosts, and
 
 
 **$$$$$ https://forge.puppet.com/puppetlabs/stdlib ----->>> config tool
+https://github.com/puppetlabs/puppetlabs-stdlib
+
 
 
 https://docs.puppet.com/guides/augeas.html *******
